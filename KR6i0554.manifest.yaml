@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6i0554/v1
+canonical_location: https://kanripo.org/bkk/KR6i0554/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 圓覺經佚文
+  identifiers:
+    alt_id:
+    - X01n0001
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X01/X01n0001.xml
+    old_id: X01n0001
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0554_000.yaml, hash: 'sha256:e719e3d132f37b677e6c3e72715ac91d1e9a844a5207570663520d615ff97747'}
+  - {seq: 1, filename: KR6i0554_001.yaml, hash: 'sha256:932c48648763647229ddf35a4413061d46a6f8655582d75847a61917782c0fdd'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0554_001.markers.yaml, hash: 'sha256:331c8994ee910ccf5a8f2ddb72e14655849be6b1abd5545d460a2be064f6b5d8'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0554_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 335
+  label: 圓覺經佚文
+  type: juan
+  level: 1
+hash: sha256:2d863e5fbb6c45040c62ca8699fc6a68def0c71c99fd9af0bd7894240ce28e86
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: X
