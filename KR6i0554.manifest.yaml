@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6i0554_000.yaml, hash: 'sha256:e719e3d132f37b677e6c3e72715ac91d1e9a844a5207570663520d615ff97747'}
-  - {seq: 1, filename: KR6i0554_001.yaml, hash: 'sha256:932c48648763647229ddf35a4413061d46a6f8655582d75847a61917782c0fdd'}
+  - {seq: 1, filename: KR6i0554_001.yaml, hash: 'sha256:d3e367db5bc54549888b0c1b37b981071bd8d9f93c24374926363e1d33a264e8'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0554_001.markers.yaml, hash: 'sha256:331c8994ee910ccf5a8f2ddb72e14655849be6b1abd5545d460a2be064f6b5d8'}
+  - {seq: 0, role: markers, filename: assets/KR6i0554_000.markers.yaml, hash: 'sha256:d67521dd9f5ba32016787703a07ecc3c2304dce9f298d6d33b80fb539f9f7287'}
+  - {seq: 1, role: markers, filename: assets/KR6i0554_001.markers.yaml, hash: 'sha256:2c685d41dac29a1c665968a46891472d429472e08cc74691ba4cef3a36b459a3'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,9 +32,6 @@ table_of_contents:
   label: 圓覺經佚文
   type: juan
   level: 1
-hash: sha256:2d863e5fbb6c45040c62ca8699fc6a68def0c71c99fd9af0bd7894240ce28e86
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:6c41b1cd522694f976f66d9188df1f9a89d9c8078a2148ced53916144b0fecdc
 editions:
 - short: X
